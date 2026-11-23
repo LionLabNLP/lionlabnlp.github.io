@@ -207,13 +207,18 @@ permalink: /
   }
 
   .funding-block a {
-    color: #E26600;
-    text-decoration: none;
-    border-bottom: 1px solid #E26600;
     transition: opacity 0.2s;
   }
 
   .funding-block a:hover { opacity: 0.7; }
+
+  /* Underline the links in the sentence only — a border on the logo links
+     draws a rule across the bottom of each logo's box. */
+  .funding-block p a {
+    color: #E26600;
+    text-decoration: none;
+    border-bottom: 1px solid #E26600;
+  }
 
   .funding-logo {
     height: 200px;
