@@ -220,18 +220,22 @@ permalink: /
     border-bottom: 1px solid #E26600;
   }
 
+  /* 140px is the largest size at which all three logos still sit on one row
+     inside the 1100px column, with the sentence on its own row beneath. Going
+     smaller pulls the sentence up alongside them and squeezes it into a
+     narrow column, which reads worse than the extra row. */
   .funding-logo {
-    height: 200px;
+    height: 140px;
     width: auto;
     display: block;
     flex-shrink: 0;
   }
 
-  /* The DFG and SECAI marks are wide wordmarks — at the full 200px they would
-     each run nearly 1000px across, so they are held to a height that keeps
-     them in proportion with the ScaDS logo beside them. Their aspect ratios
-     are within half a percent of each other, so one rule serves both. */
-  .funding-logo-wordmark { height: 95px; }
+  /* The DFG and SECAI marks are wide wordmarks — matched on height they would
+     each run more than twice as wide as the ScaDS logo, so they are held to
+     about 47% of it. Their aspect ratios are within half a percent of each
+     other, so one rule serves both. */
+  .funding-logo-wordmark { height: 66px; }
 
   @media (max-width: 800px) {
     .about-hero {
@@ -240,8 +244,8 @@ permalink: /
     .news-item { grid-template-columns: 1fr; row-gap: 0.9rem; }
     .news-item .lion-photo-frame { margin-left: 0; }
     .about-hero-logo img { max-width: 384px; }
-    .funding-logo { height: 100px; }
-    .funding-logo-wordmark { height: 56px; }
+    .funding-logo { height: 90px; }
+    .funding-logo-wordmark { height: 48px; }
   }
 </style>
 
