@@ -227,9 +227,11 @@ permalink: /
     flex-shrink: 0;
   }
 
-  /* The DFG mark is a wide wordmark — matched on height it would run nearly
-     1000px across, so it is matched on the width of the ScaDS logo instead. */
-  .funding-logo-dfg { height: 95px; }
+  /* The DFG and SECAI marks are wide wordmarks — at the full 200px they would
+     each run nearly 1000px across, so they are held to a height that keeps
+     them in proportion with the ScaDS logo beside them. Their aspect ratios
+     are within half a percent of each other, so one rule serves both. */
+  .funding-logo-wordmark { height: 95px; }
 
   @media (max-width: 800px) {
     .about-hero {
@@ -239,7 +241,7 @@ permalink: /
     .news-item .lion-photo-frame { margin-left: 0; }
     .about-hero-logo img { max-width: 384px; }
     .funding-logo { height: 100px; }
-    .funding-logo-dfg { height: 56px; }
+    .funding-logo-wordmark { height: 56px; }
   }
 </style>
 
@@ -332,14 +334,21 @@ permalink: /
            src="{{ '/assets/img/logos/scads_rgb.png' | relative_url }}"
            alt="ScaDS.AI Dresden/Leipzig">
     </a>
+    <a href="https://secai.org/" target="_blank" rel="noopener">
+      <img class="funding-logo funding-logo-wordmark"
+           src="{{ '/assets/img/logos/secai_logo.png' | relative_url }}"
+           alt="SECAI — School of Embedded Composite Artificial Intelligence">
+    </a>
     <a href="https://www.dfg.de/en" target="_blank" rel="noopener">
-      <img class="funding-logo funding-logo-dfg"
+      <img class="funding-logo funding-logo-wordmark"
            src="{{ '/assets/img/logos/dfg_logo.png' | relative_url }}"
            alt="Deutsche Forschungsgemeinschaft (DFG)">
     </a>
     <p>We are grateful for support from
       <a href="https://scads.ai/" target="_blank" rel="noopener">ScaDS.AI Dresden/Leipzig</a>
-      (Center for Scalable Data Analytics and Artificial Intelligence) and the
+      (Center for Scalable Data Analytics and Artificial Intelligence),
+      <a href="https://secai.org/" target="_blank" rel="noopener">SECAI</a>
+      (School of Embedded Composite Artificial Intelligence) and the
       <a href="https://www.dfg.de/en" target="_blank" rel="noopener">Deutsche Forschungsgemeinschaft</a>
       (DFG, German Research Foundation).
       <!-- TODO: add further funders here -->
