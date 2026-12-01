@@ -12,6 +12,10 @@
 # column empty. Downscale before committing — roughly 400px on the short side
 # is plenty.
 
+- date: "December 2026"
+  title: "Leonie Weissweiler was elected a PI of SECAI"
+  body: "Leonie Weissweiler has been elected a PI of <a href=\"https://secai.org/\" target=\"_blank\" rel=\"noopener\">SECAI</a>, the School of Embedded Composite Artificial Intelligence — a DAAD Zuse School run jointly by TU Dresden and Leipzig University."
+
 - date: "November 2026"
   title: "Leonie Weissweiler gave an invited talk at the University of Technology Nuremberg"
   body: "Leonie Weissweiler gave an invited talk on <em>Computational Typology</em> in the <a href=\"https://www.utn.de/departments/department-computer-science-artificial-intelligence/nlu/\" target=\"_blank\" rel=\"noopener\">Natural Language Understanding</a> group of <a href=\"https://www.utn.de/person/prof-dr-michael-roth/\" target=\"_blank\" rel=\"noopener\">Michael Roth</a> at the University of Technology Nuremberg."
