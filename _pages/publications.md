@@ -122,6 +122,24 @@ permalink: /publications/
     <p class="pub-year">2026</p>
     <div>
       <p class="pub-title">
+        <a href="https://arxiv.org/abs/2611.10266" target="_blank" rel="noopener">
+
+          I play of the cello: Evaluating Constructional Bleeding in Multilingual LLMs with CALQUE
+        </a>
+      </p>
+      <p class="pub-authors">Toshiki Nakai, Yu-Yin Hsu, Marie-Catherine de Marneffe, Joakim Nivre, Jakob Prange, Nathan Schneider, Wesley Scivetti, Tiago Timponi Torrent, <strong>Leonie Weissweiler</strong></p>
+      <p class="pub-venue"><em>Preprint, arXiv:2611.10266</em></p>
+      <button class="pub-toggle" onclick="this.nextElementSibling.classList.toggle('open'); this.textContent = this.nextElementSibling.classList.contains('open') ? 'Hide abstract ↑' : 'Abstract ↓'">Abstract ↓</button>
+      <p class="pub-abstract">
+        Languages use different morphosyntactic strategies to express the same meaning. Speakers of multiple languages are able to apply strategies from one language to another, either by mistake or intentionally, to produce a literal translation, or calque. Considering that large language models (LLMs) have been shown to generalize crosslingually, despite being predominantly trained on English, we investigate whether they overgeneralize constructional strategies from English to other languages. To test this, we create a dataset of 5583 sentence pairs across seven languages, matching literal translations of strategies from English into other languages, and literal translations of the other languages' strategies into English. We then quantify constructional bleeding by measuring how often strategies from English are assigned a higher probability than native strategies. We find that models often fail to assign higher probabilities to native strategies and tend to prefer English-derived strategies even when evaluating sentences in other languages. Our findings highlight the limitations of the current English-dominant training paradigm.
+      </p>
+    </div>
+  </div>
+
+  <div class="pub-entry">
+    <p class="pub-year">2026</p>
+    <div>
+      <p class="pub-title">
         <a href="https://arxiv.org/abs/2610.13607" target="_blank" rel="noopener">
 
           BLiMPPI: Benchmark of Linguistic Minimal Pairs for Polarity Items
