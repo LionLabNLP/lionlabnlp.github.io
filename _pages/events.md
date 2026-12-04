@@ -139,51 +139,6 @@ permalink: /events/
     margin-top: 1.25rem;
   }
 
-  /* ── Outage notice ──
-     Temporary: remove this block and the matching markup once the university
-     mailing list is reachable again. */
-  .outage-notice {
-    background: #fdf3f1;
-    border: 1px solid #f0cdc6;
-    border-left: 3px solid #b3261e;
-    padding: 1.1rem 1.5rem;
-    margin-bottom: 1.5rem;
-    display: flex;
-    align-items: baseline;
-    gap: 0.9rem;
-    flex-wrap: wrap;
-  }
-
-  .outage-notice-tag {
-    font-family: var(--lion-caps-font, 'Amasis MT Pro', Georgia, serif);
-    font-size: 0.68rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #fff;
-    background: #b3261e;
-    padding: 0.15rem 0.55rem;
-    flex-shrink: 0;
-  }
-
-  .outage-notice p {
-    font-family: 'Lora', Georgia, serif;
-    font-size: 0.92rem;
-    color: var(--lion-body);
-    line-height: 1.7;
-    margin: 0;
-    flex: 1;
-    min-width: 15rem;
-  }
-
-  .outage-notice a {
-    color: #b3261e;
-    text-decoration: none;
-    border-bottom: 1px solid #b3261e;
-    transition: opacity 0.2s;
-  }
-
-  .outage-notice a:hover { opacity: 0.7; }
-
   .mailing-list-block {
     background: var(--lion-bg-tint);
     border: 1px solid var(--lion-border);
@@ -218,19 +173,6 @@ permalink: /events/
   <div class="lion-page-header">
     <h1>Events</h1>
     <div class="lion-page-rule"></div>
-  </div>
-
-  <!-- Outage notice — remove once the university mailing list works again -->
-  <div class="outage-notice">
-    <span class="outage-notice-tag">Notice</span>
-    <p>
-      Because of the continuing server outages at Leipzig University, we cannot use our
-      regular mailing list until further notice. Updates on the outages are posted on the
-      <a href="https://www.uni-leipzig.de/" target="_blank" rel="noopener">university website</a>.
-      In the meantime, you can sign up to our temporary list to keep receiving talk
-      announcements:
-      <a href="https://groups.google.com/g/nlp-talks" target="_blank" rel="noopener">groups.google.com/g/nlp-talks</a>.
-    </p>
   </div>
 
   <div class="mailing-list-block">
