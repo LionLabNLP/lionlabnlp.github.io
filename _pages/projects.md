@@ -135,7 +135,7 @@ permalink: /projects/
           </div>
           <div class="project-row">
             <dt>Duration</dt>
-            <dd>Three years, from 2027</dd>
+            <dd>Three years, from January 2027</dd>
           </div>
           <div class="project-row">
             <dt>With</dt>
