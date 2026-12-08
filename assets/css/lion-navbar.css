@@ -151,7 +151,10 @@ body {
   text-transform: uppercase;
   color: rgba(255,255,255,0.9);
   text-decoration: none;
-  padding: 0.45rem 0.9rem;
+  /* 0.65rem, not 0.9: with nine links the row needs 1116px at 0.9rem against
+     the 1100px inner width, so Publications/Projects/Teaching would spill past
+     the logo. Trimming the horizontal padding brings it to 1044px. */
+  padding: 0.45rem 0.65rem;
   position: relative;
   transition: color 0.2s;
 }
@@ -160,7 +163,7 @@ body {
   content: '';
   position: absolute;
   bottom: 0;
-  left: 0.9rem; right: 0.9rem;
+  left: 0.65rem; right: 0.65rem;
   height: 1.5px;
   background: var(--lion-white);
   transform: scaleX(0);
